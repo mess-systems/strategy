@@ -1,0 +1,69 @@
+# Invented example company; all figures and scenarios are synthetic and illustrative only.
+priorities:
+  - id: P1
+    title: Reconcile shipment events
+    domains: [it, data]
+    owner: Data lead
+    source_refs: [company-brief.yaml, diagnosis.md, environment.md]
+    metric: Conflicting timestamps per 100 exceptions
+    target_value: 4
+    target_approved_by: Operations director
+    first_step: Replay 100 exceptions through a timestamp consistency check.
+    value_model_ref: null
+    links:
+      capabilities: [M-DATA-MGT]
+      requirements: [T-DATA-002, T-DATA-003]
+      blueprints: [data-platform-stages]
+      tech_radar: [postgresql]
+    gap_refs: [GAP-001]
+
+  - id: P2
+    title: Limit depot access
+    domains: [it, data, cybersecurity]
+    owner: Identity lead
+    source_refs: [company-brief.yaml, environment.md]
+    metric: Share of support sessions using expiring credentials
+    target_value: "100%"
+    target_approved_by: Operations director
+    first_step: Map a single depot role and test expiry and denial at a second depot.
+    value_model_ref: null
+    links:
+      capabilities: [M-IAM, M-SECRETS]
+      requirements: [T-IAM-008]
+      blueprints: [iam-access-management, data-sql-access]
+      tech_radar: [keycloak, openbao, postgresql]
+    gap_refs: [GAP-002]
+
+  - id: P3
+    title: Reconstruct support lookups
+    domains: [cybersecurity, it]
+    owner: Security lead
+    source_refs: [diagnosis.md, company-brief.yaml]
+    metric: Reconstructable lookups per ten sampled
+    target_value: 10
+    target_approved_by: Operations director
+    first_step: Replay ten synthetic lookups and match the actor and event ID in Wazuh.
+    value_model_ref: null
+    links:
+      capabilities: [M-SECOPS-IR]
+      requirements: [T-SEC-001, T-SEC-020]
+      blueprints: [GAP-003]
+      tech_radar: [wazuh]
+    gap_refs: [GAP-003, GAP-004]
+
+  - id: P4
+    title: Shorten reviewed replies
+    domains: [ai, data, cybersecurity, it]
+    owner: Dispatch lead
+    source_refs: [options.md, environment.md, diagnosis.md]
+    metric: Median minutes per exception including human review
+    target_value: 9
+    target_approved_by: Operations director
+    first_step: Compare reviewed drafts with manual replies on the same night-shift cases.
+    value_model_ref: https://github.com/mess-systems/ai-value-model/blob/a45be23f5188415df34c27809c1dc27b1ef743ba/data/inputs.yaml
+    links:
+      capabilities: [M-AI-GUARD, M-AI-MLSECOPS]
+      requirements: [T-AI-012, T-AI-017, T-DATA-009]
+      blueprints: [adlc-agent-evals]
+      tech_radar: [agentevals]
+    gap_refs: []
