@@ -1,86 +1,75 @@
----
-title: "Unified IT, Data, Cybersecurity and AI strategy for [PERIOD]"
-status: draft
-period: "[PERIOD]"
-domains: [it, data, cybersecurity, ai]
-owner: "[Strategy owner role]"
-public-ok: false
-created: "[YYYY-MM-DD]"
----
+# [Area] strategy for [period]
 
-# IT, Data, Cybersecurity and AI strategy for [PERIOD]
+[Owner] · [Draft or decision date] · [Next review]
 
-> Work in a private copy. Replace the prompts and reconcile IDs with `traceability.yaml` and `gaps.yaml`.
+> Replace the quoted prompts with your answers. The examples describe a fictional repair business. A small team can use one sentence per answer and three short priority entries. Put unknowns in section 9 and keep going.
 
-## 1. Context and baseline
+## 1. Why we exist and what we will become
 
-[Business goal, scope, horizon and hard constraints from the company brief.]
+> Who would lose what if our area disappeared? Who will we serve, where will we focus, and what should be different across our area by the end of the period? What can we decide ourselves?
+>
+> *Company.* We keep regional clinics working. By December we will guarantee repairs across three regions instead of selling visits one at a time.
+> *Function.* Service operations will take responsibility for restoring equipment across all branches, including parts and scheduling.
+> *Team.* We will own parts availability for every branch. We choose stock levels within the purchasing limit.
 
-| Domain | Baseline on [DATE] | Evidence |
-|---|---|---|
-| IT | [Services, team and bottlenecks] | [Document] |
-| Data | [Quality, access and lineage] | [Document] |
-| Cybersecurity | [Access controls, secrets and monitoring] | [Document] |
-| AI | [Pilots and data sharing limits] | [Document] |
+## 2. All the work we do today
 
-Bring over the 3–6 factors selected in `environment.md`. Use one line per factor.
+> List the services we run, changes under way and work ready to stop. How much money and staff time does each take? Who allocates them? Where do schedules clash and who settles it? Who checks results independently of the people reporting them? Use a recent case to test the overall picture.
+>
+> *Example.* Of 20 people, 15 handle repairs, four open branches and one compiles reports. The service director assigns shifts. A shared rota resolves clashes. Finance checked 60 closed jobs. Eleven needed a second visit, including one closed while the part was still in transit.
 
-- [Fact] [Change and its effect on the decision] ([primary source](https://example.org/), [date checked]).
+## 3. What we promise each other
 
-## 2. Diagnosis
+> What does the level above give us and expect back? What do we exchange with peers? What do we ask of teams or people inside our area, and what do they decide? Mark promises as agreed or proposed. Follow at least two priorities both ways when possible. Which limit must others plan around?
+>
+> *Example.* The company funds three regions. Operations promises repair times, gets demand forecasts from Sales and gives it bookable slots. Branches choose shifts. A shortage of trained staff rules out a fourth region.
+>
+> **No strategy above or beside you yet?** Write the assumption, the question to ask and what you can safely promise. Compare the answer with sections 6–8 when it arrives.
+>
+> *Example.* We assume current funding continues. Will Finance protect training time? We can still check stock now.
 
-| Check | Question | Evidence or [Assumption] | Bottleneck |
-|---|---|---|---|
-| Operations | Who delivers value and what slows them down? | [Evidence] | [Constraint] |
-| Cross-domain coordination | Where do standards, permissions or dependencies clash? | [Evidence] | [Constraint] |
-| Management and independent audit | How are resources allocated? What do CI checks, SIEM logs or restore drills show? | [Evidence] | [Constraint] |
-| External sensing and adaptation | Who tracks threats, regulations and technology shifts and acts on them? | [Evidence] | [Constraint] |
-| Policy and balance | Who weighs operations against change and sets risk appetite? | [Evidence] | [Constraint] |
+## 4. What is changing and what could come next
 
-**Core challenge.** [Describe the obstacle and its cause in 2–3 sentences.]
+> Which outside changes could alter demand, costs or the skills we need? What evidence do we have? Who looks ahead, how often and which sign would make us reconsider?
+>
+> *Example.* Two suppliers announced longer lead times. Purchasing checks delivery dates monthly. A six-week wait would make local stocks cheaper than rush orders.
 
-**Guiding policy.** [Explain how to choose actions in 1–2 sentences.]
+## 5. One main challenge and our approach
 
-## 3. Unified priorities and cross-domain decisions
+> What single obstacle explains why the whole area cannot yet deliver the future in section 1? What rule will guide us when two worthwhile goals compete?
+>
+> *Example.* We sell response times without knowing which parts or skills are available. Only promise a repair date when both are secured, even if we lose an order.
 
-[Selected option from `options.md` and order of work. Give each priority an ID and outcome.]
+## 6. What we choose and what we refuse
 
-| Priorities and domains | Dependency or conflict | Resolution |
-|---|---|---|
-| [P1 → P2, domains] | [Competing goals] | [What comes first, who compromises and how to check readiness] |
+> Compare two feasible directions using the same budget and period. What do we gain, risk and give up? Who chose? Name work we will stop, decline or postpone and what that frees up.
+>
+> *Company.* We chose repeat contracts over a fourth region. We give up new territory to fund reliable repairs.
+> *Function.* We will train existing technicians instead of hiring a separate emergency crew. We lose short-term cover.
+> *Team.* We will stock common parts locally and decline same-day promises for rare parts. This keeps cash available for fast-moving stock.
 
-## 4. Initiatives and traceability
+## 7. Our priorities for the period
 
-Repeat for each priority. Replace missing links with a `GAP-NNN` from section 6.
+> Choose 3–5 results that together address the challenge. Which needs across the area would remain if the first project were cancelled? Avoid listing stages of one project. For each give an owner, a result by period end, people and money, a measure with baseline and target, and what must come from whom. Mark unconfirmed targets. Use one entry per priority.
+>
+> *Example.* **Fewer repeat visits.** By December, branches can complete routine repairs on site. The service lead has four people and €300k. First-visit fixes rise from 72% to 90% in the job log. Purchasing must reserve common parts.
+>
+> **Shift coverage.** By December each branch can staff night calls. Training lead, one person, €120k. Qualified branches rise from one to three on the rota. Managers must release trainees.
+>
+> **Affordable guarantees.** By December every contract covers parts and labour. Pricing lead, one person, €80k. Costed renewals rise from 60% to 100% in the contract register. Finance supplies rates.
 
-### [P1. Title]
+## 8. Where people and money go, then the first quarter
 
-- **Domains and owner.** [Domains, accountable role, teams and systems.]
-- **Evidence.** [Link to a fact or diagnosis finding.]
-- **Catalogs.** [Capability module, requirement IDs, blueprint folder, tech-radar card and ring.]
-- **Cost and value.** [Link to the calculation or gap.]
-- **First step.** [Concrete action for the next 2–4 weeks.]
+> Divide the whole budget and available time between ongoing work, change and winding work down. What moves from last year? Do the totals add up? Show which priorities share resources and count them once. What skills are missing?
+>
+> *Example.* Of 20 people and €1.6m, 13 and €1m run services, six and €500k fund the priorities, one and €100k retire old reports. The four people improving repairs are part of the six.
+>
+> **Only then plan the first quarter.** What does each owner do first, by when, and what must be true before the next step?
+>
+> *Example.* By March the service lead will test the parts list in two branches. Expand only if repeat visits fall without longer waits.
 
-## 5. Outcome metrics
+## 9. Open decisions and review
 
-| ID | Outcome metric | Baseline and source | Target | Approved by |
-|---|---|---|---|---|
-| P1 | [What changes] | [Starting value] | TBD | [Role after decision] |
-
-## 6. Assumptions and gap register
-
-- [Assumption] [What needs checking, how, by whom and when.]
-
-| ID | Priority and domain | Missing artifact | Target repository | Severity |
-|---|---|---|---|---|
-| GAP-001 | [P1, domain] | [Type and description] | [Repository] | [High, medium or low] |
-
-## 7. Explicit non-goals
-
-- [Deferred work, reason and conditions for reconsidering.]
-
-## 8. Review cadence and sources
-
-- **Quarterly review.** [Who checks metrics, assumptions and gaps, on what dates and when to change or stop an initiative.]
-- **Sign-off.** [Owner decision on targets and review schedule, date and annual planning window.]
-- **Sources.** [Titles, links to documents and primary sources, dates checked.]
+> Which targets or commitments still need a decision? Who asks whom by when, and what can proceed meanwhile? When will we review all priorities, who checks the evidence, what must not get worse and when will we move resources or stop?
+>
+> *Example.* The director asks Finance about training by 15 January. Stock checks continue. Each quarter Finance samples completed jobs. If waits rise for two months, pause expansion and return staff to repairs.

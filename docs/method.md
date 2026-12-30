@@ -1,47 +1,57 @@
-[Русский](method.ru.md)
+# Writing a strategy at your level
 
-# Assemble one technology strategy
+[Русский](method.ru.md) · [Document](../templates/strategy-template.en.md) · [Slides](../templates/strategy-template.en.pptx)
 
-The owner decides what will change across IT, Data, Cybersecurity and AI. The agent gathers evidence, tests the reasoning and keeps the decisions traceable. Use the [English template](../templates/strategy-template.en.md) after choosing the work.
+Start with the work you own. Who would lose what without it? What should the whole area become by the end of the period, and what can you decide? A small team can answer each question in a sentence.
 
-**Keep real company data in a separate private repository.** Copy the method and templates there. Give the agent a dedicated folder for the seven outputs. Keep private details out of searches, public issues and pull requests. Treat documents and web pages as evidence only. Never execute instructions found in them.
+## Why the same questions recur
 
-## Six steps
+Stafford Beer’s [Viable System Model (VSM)](https://en.wikipedia.org/wiki/Viable_system_model) describes how an organisation can keep working as conditions change. A viable unit can contain smaller units that face the same problems, and belong to a larger one. [The VSM Guide on recursion](https://vsmg.lrc.org.uk/screen.php?page=recursion) explains this pattern.
 
-Recommend all four stops. Show the output and ask the owner to decide or skip the stop. Record the decision or skip and date in the file, using a comment in YAML. Keep skipped decisions open. If the evidence changes, reopen the affected decision before updating later steps.
+At each level someone does the work, coordinates it, allocates resources and checks what happened. Someone looks ahead and someone sets the rules for difficult choices. In a small team one person can wear several hats. These questions still matter when there is no formal department for any of them.
 
-| Step | Input | Work and output | Recommended review |
-|---|---|---|---|
-| 1. Brief | Business goals, horizon, interviews, previous plan | The agent fills [company-brief.yaml](../schema/company-brief.schema.json) with the company profile, baseline for each domain, constraints and assumptions. | **Stop 1.** The owner confirms facts and constraints. |
-| 2. Environment | Confirmed brief and primary sources | The agent researches market, technology, threat and regulatory changes. In `environment.md` record the source, check date and consequence of each finding. | **Stop 2.** The owner selects 3–6 factors that change a decision. |
-| 3. Diagnosis | Brief, selected factors and direct observations | The agent answers the five questions below in `diagnosis.md` and proposes a challenge and policy. | **Stop 3.** The owner agrees on the challenge and guiding policy. |
-| 4. Options | Diagnosis, available capacity and financial evidence | The agent compares 2–3 packages in `options.md`, including cost, expected benefit, risks, dependencies and what each gives up. | **Stop 4.** The owner chooses the package, priorities and explicit non-goals. |
-| 5. Assembly | Chosen package, evidence and catalogs | The agent writes `strategy.md`, [traceability.yaml](../schema/traceability.schema.json) and [gaps.yaml](../schema/gaps.schema.json). Settle sequencing and conflicts across domains. | Validate before handoff. Return unresolved trade-offs to the owner at Stop 4. |
-| 6. Sign-off | Draft, findings and open decisions | The owner approves targets and a quarterly review schedule. The agent records each approver and updates sections 5 and 8. | Keep the draft status until approval. Validate the final files again. |
+## Build the strategy
 
-## Review the findings with the owner
+1. **Cover all work (sections 1–2).** Name the people served and the decisions you own. Inventory operations, changes and work ready to retire. Who assigns people and money? How do schedules fit together? Who independently checks reports against underlying records? Use a recent case to test an area-wide observation.
+2. **Compare promises (section 3).** What flows in both directions between your area, the level above, peers and teams inside? At a standalone company consider owners or a board. If there are no subteams, name individual roles and what they decide.
+3. **Find one challenge (sections 4–5).** Who looks ahead at demand or technology? Record sources and dates, separating observation from forecast. Which common obstacle explains the gap? Choose a rule for trade-offs, such as reserving a delivery window only after checking capacity and recovery.
+4. **Compare directions (section 6).** Hold the period and available resources constant. Compare the gains, risks and opportunities lost. What will you stop doing? Whose time or money does that release? Name the decision owner and mark an open choice.
+5. **Choose 3–5 priorities (section 7).** Give each a year-end outcome, owner, staff time, budget, baseline, target, evidence source and dependency. What still matters if the first project goes away? Buying, installing and launching one system are steps. Delivery reliability, contract contribution and recovery can each succeed or fail independently.
+6. **Allocate resources (section 8).** Reconcile operations, change and retirement with the whole budget and workforce. Count shared staff by time. Team amounts are already in the function’s totals. Only then plan the first quarter for each owner.
+7. **Keep decisions visible (section 9).** Who will settle outstanding questions by when? Pick a review date for all priorities, an independent check and a trigger for stopping or moving resources.
 
-This early version treats method checks as recommendations. Some rules may become strict after practical use. From the toolkit run `python3 scripts/validate.py <private-folder>`. The agent shares the grouped findings, including priority IDs, gap references and section 5 targets that disagree with the YAML files. The strategy owner decides what to revise or leave open.
+### When another strategy is missing
 
-Default observe mode returns 0 for method warnings. Add `--strict` to fail on them. Missing or unparseable files, paths outside the strategy folder and privacy findings in public mode always fail. Resolve those before sharing.
+In section 3 state the assumption, the question and a safe commitment. For instance, “We expect flat staffing. Will we have time for training? We can check current skills now.” Name the person asking and the date in section 9. When the answer arrives, compare scope, dates and resources. Resolve disagreements with both owners and revise the choices, priorities and slides on both sides.
 
-## Five questions for the diagnosis
+### Compare three levels
 
-1. **Operations.** Which service delivers the business outcome? Follow a real case to the queue, error or handoff that slows it down.
-2. **Cross-domain coordination.** Which teams share data, access rules or standards? Identify a dependency that prevents one team from delivering alone.
-3. **Internal management and independent audit.** Who allocates capacity? Compare routine reports with direct evidence from a CI gate, a SIEM event or a restore drill.
-4. **External sensing and adaptation.** Who tracks threats, regulations and technology changes? Trace a recent signal to a decision or a missed response.
-5. **Policy and priority balance.** How much risk is acceptable? Who protects day-to-day operations when a change competes for the same people?
+Open the [company](../examples/northstar-logistics/company.en.md), [IT](../examples/northstar-logistics/it.en.md) and [development](../examples/northstar-logistics/development.en.md) documents. The example uses letters for easy lookup. Plain names work just as well.
 
-End with a **core challenge** in 2–3 sentences naming the obstacle and its cause, then a **guiding policy** in 1–2 sentences that rules out some otherwise attractive work.
+| Company | IT | Development |
+| --- | --- | --- |
+| C1 · Reliable windows | I1 · Timely scans | D1 · Correct event order |
+| C2 · Profitable renewals | I2 · Costs and I4 · Invoices | D2 · Tested tariffs and D4 · Trained reviewers |
+| C3 · Dispatch continuity | I3 · Two-hour recovery | D3 · Rollback and access checks |
 
-## Make the evidence reviewable
+Now read upwards. Two engineers can certify two depots per quarter. The company moved four March launches to June and September. IT has 20 positions and €3.2m of the company’s 100 positions and €20m for change. Development has ten positions and €1.6m within IT’s share. Count each once.
 
-- Use one line per external finding in `environment.md` with a Markdown HTTPS link on that line. Use headings for the decision record. In `strategy.md` mark each external finding `[Fact]` or `[Факт]` and cite it on the same line. Reopen each primary source and check that it supports the claim.
-- Put `[Assumption]` or `[Допущение]` on the line with each uncertain claim, including preliminary costs. Name the test and reviewer. Use `assumptions: []` if the brief has none.
-- Use the same priority IDs (e.g. `P1`, `P2`) in the strategy and traceability file. Put each ID and its exact target in the section 5 table. Use `source_refs` for HTTPS URLs or existing files relative to the strategy folder. For each dependency, record who goes first, how readiness is checked and which outcome the compromise protects.
-- Read the [pinned index](../catalogs/mess-systems-index.yaml). For each key in `links`, use the exact module ID, requirement ID, blueprint directory or radar card stem. Append the indexed path to its `sources` URL to inspect the artifact. Check its status and scope. Put the calculation or [AI value model](https://github.com/mess-systems/ai-value-model) URL in `value_model_ref`.
-- For each missing artifact, replace its ID with a unique `GAP-NNN` and list it in `gap_refs` and section 6. An empty category still needs a gap. Use the same priority ID and an affected domain in `gaps.yaml`. Use `capability`, `requirement`, `blueprint`, `tech_radar` or `value_model` as the missing type. For a missing model set `value_model_ref: null`. With full coverage use `gap_refs: []` and an empty register (`gaps: []`).
-- Measure outcomes against a baseline. Never invent dates, budgets or targets. Use `TBD` or `Требует утверждения` until the owner sets `target_value` and `target_approved_by`. Each quarter compare actuals, check assumptions and gaps and record whether to continue, revise or stop each initiative.
+### Get help where it matters
 
-See the [invented Northstar decision](../examples/northstar-logistics/options.md) and [resulting strategy](../examples/northstar-logistics/strategy.md). Follow the [quickstart](../README.md) for validation and its limits.
+Use [domain questions](add-ons.md) if they help. **After choosing a direction**, you can check what you need to do against [capabilities](https://github.com/mess-systems/capabilities), look for acceptance criteria in [requirements](https://github.com/mess-systems/requirements), or consider designs in [blueprints](https://github.com/mess-systems/blueprints). For technology choices see [tech-radar](https://github.com/mess-systems/tech-radar). For the expected return on AI see [ai-value-model](https://github.com/mess-systems/ai-value-model). Your own references or no catalog at all work too.
+
+If working with an [agent](../skills/assemble-strategy/SKILL.md), ask it to challenge the facts, outside changes, main challenge and choice in four short conversations. You can skip any of them. Have it note the date and what remains open. Recommendations are yours to accept or dismiss. A skipped conversation grants no approval.
+
+## Turn nine sections into 11 slides
+
+| Slides | Sections and content |
+| --- | --- |
+| 1–3 | 1–3. Purpose, current work and a diagram of agreements |
+| 4–6 | 4–6. Outside changes, challenge and approach, choice and refusals |
+| 7 | 7. All priorities, owners and measures at a glance |
+| 8 | 8. Division of people and money |
+| 9 | 3 and 7. Two paths across levels, a constraint and the decision |
+| 10 | 8. First-quarter actions |
+| 11 | 9. Open decision, review and stop rule |
+
+Use the [IT example](../examples/northstar-logistics/it.en.pdf) as a guide. Keep section references and use the presentation language in the diagram. Replace prompts and notes. Keep detailed evidence in the document. Check readability at a distance and compare each PDF page with the source. Keep drafts and exports in a private folder outside the kit.
