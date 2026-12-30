@@ -8,7 +8,7 @@ Start with the work you own. Who would lose what without it? What should the who
 
 Stafford Beer’s [Viable System Model (VSM)](https://en.wikipedia.org/wiki/Viable_system_model) describes how an organisation can keep working as conditions change. A viable unit can contain smaller units that face the same problems, and belong to a larger one. [The VSM Guide on recursion](https://vsmg.lrc.org.uk/screen.php?page=recursion) explains this pattern.
 
-At each level someone does the work, coordinates it, allocates resources and checks what happened. Someone looks ahead and someone sets the rules for difficult choices. In a small team one person can wear several hats. These questions still matter when there is no formal department for any of them.
+At each level someone does the work, coordinates it, allocates resources and checks what happened. Someone looks ahead and someone sets the rules for difficult choices. In a small team one person can play several roles. If you work alone, describe your actual dependencies. Identify the records someone could use to repeat the check. If you alone checked the result, independent review remains an open question.
 
 ## Build the strategy
 
@@ -16,8 +16,8 @@ At each level someone does the work, coordinates it, allocates resources and che
 2. **Compare promises (section 3).** What flows in both directions between your area, the level above, peers and teams inside? At a standalone company consider owners or a board. If there are no subteams, name individual roles and what they decide.
 3. **Find one challenge (sections 4–5).** Who looks ahead at demand or technology? Record sources and dates, separating observation from forecast. Which common obstacle explains the gap? Choose a rule for trade-offs, such as reserving a delivery window only after checking capacity and recovery.
 4. **Compare directions (section 6).** Hold the period and available resources constant. Compare the gains, risks and opportunities lost. What will you stop doing? Whose time or money does that release? Name the decision owner and mark an open choice.
-5. **Choose 3–5 priorities (section 7).** Give each a year-end outcome, owner, staff time, budget, baseline, target, evidence source and dependency. What still matters if the first project goes away? Buying, installing and launching one system are steps. Delivery reliability, contract contribution and recovery can each succeed or fail independently.
-6. **Allocate resources (section 8).** Reconcile operations, change and retirement with the whole budget and workforce. Count shared staff by time. Team amounts are already in the function’s totals. Only then plan the first quarter for each owner.
+5. **Choose 3–5 priorities (section 7).** Give each a year-end outcome, owner, staff time, budget, baseline, target, evidence source and dependency. What still matters if the first project goes away? Buying, installing and launching one system are steps. Delivery reliability, contract contribution and recovery can each succeed or fail independently. Now return to section 3 and check two outcomes against the promises and constraints.
+6. **Allocate resources (section 8).** Reconcile operations, change and retirement with the whole budget and workforce. Count shared staff by time. Team amounts are already in the function’s totals. Compare the work estimate with the time and money available. If there is a shortfall, show its size and name the work to defer. Only then plan the first quarter for each owner.
 7. **Keep decisions visible (section 9).** Who will settle outstanding questions by when? Pick a review date for all priorities, an independent check and a trigger for stopping or moving resources.
 
 ### When another strategy is missing
@@ -38,7 +38,11 @@ Now read upwards. Two engineers can certify two depots per quarter. The company 
 
 ### Get help where it matters
 
-Use [domain questions](add-ons.md) if they help. **After choosing a direction**, you can check what you need to do against [capabilities](https://github.com/mess-systems/capabilities), look for acceptance criteria in [requirements](https://github.com/mess-systems/requirements), or consider designs in [blueprints](https://github.com/mess-systems/blueprints). For technology choices see [tech-radar](https://github.com/mess-systems/tech-radar). For the expected return on AI see [ai-value-model](https://github.com/mess-systems/ai-value-model). Your own references or no catalog at all work too.
+Use [domain questions](add-ons.md) if they help. **After choosing a direction**, you can check what you need to do against [capabilities](https://github.com/mess-systems/capabilities), look for acceptance criteria in [requirements](https://github.com/mess-systems/requirements), or consider designs in [blueprints](https://github.com/mess-systems/blueprints). For technology choices see [tech-radar](https://github.com/mess-systems/tech-radar). For the expected return on AI see [ai-value-model](https://github.com/mess-systems/ai-value-model).
+
+A worked example of such an estimate is [a self-hosted model on a rented GPU or an API](https://github.com/mess-systems/ai-value-model/tree/main/cases/self-hosted-model): a CFO page, a formula workbook and pilot thresholds. The company in the example is fictional.
+
+You can use your own references or skip the catalogs.
 
 If working with an [agent](../skills/assemble-strategy/SKILL.md), ask it to challenge the facts, outside changes, main challenge and choice in four short conversations. You can skip any of them. Have it note the date and what remains open. Recommendations are yours to accept or dismiss. A skipped conversation grants no approval.
 
@@ -50,8 +54,8 @@ If working with an [agent](../skills/assemble-strategy/SKILL.md), ask it to chal
 | 4–6 | 4–6. Outside changes, challenge and approach, choice and refusals |
 | 7 | 7. All priorities, owners and measures at a glance |
 | 8 | 8. Division of people and money |
-| 9 | 3 and 7. Two paths across levels, a constraint and the decision |
-| 10 | 8. First-quarter actions |
+| 9 | 3 and 7. Dependencies for two outcomes, a constraint and the decision |
+| 10 | 8. First-quarter actions and when to proceed |
 | 11 | 9. Open decision, review and stop rule |
 
 Use the [IT example](../examples/northstar-logistics/it.en.pdf) as a guide. Keep section references and use the presentation language in the diagram. Replace prompts and notes. Keep detailed evidence in the document. Check readability at a distance and compare each PDF page with the source. Keep drafts and exports in a private folder outside the kit.
