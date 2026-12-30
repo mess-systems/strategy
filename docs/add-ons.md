@@ -4,6 +4,8 @@
 
 Pick the questions that could change your choice. Put answers in the numbered sections of your strategy. The examples below are fictional.
 
+First map all the work. In each area, ask what to keep running, where to invest and what to stop. Compare calls on the same people and budget. If dispatchers and AI invoice reviewers both need the data team, who gets its time first? Show the cost of that choice in sections 6–8. Use the examples below to test individual claims.
+
 ## IT
 
 - **1–2.** Which task stops when a service goes down? Follow the last interruption from the first failed transaction to recovery. Who noticed first, and how much engineering time goes to keeping it running?
@@ -11,7 +13,7 @@ Pick the questions that could change your choice. Put answers in the numbered se
 - **5–6.** Would you spend the next available week removing the dependency or rehearsing a fallback? Which feature would wait? Who accepts the remaining downtime?
 - **7–9.** Pick a limited trial. Who can switch back? How will you count failed transactions during recovery as well as minutes offline?
 
-*Example.* Checkout resumed in six minutes, but twelve orders had to be re-entered. We will rehearse restoring the queue before adding another payment option.
+*Example.* Dispatch resumed in six minutes, but twelve orders had to be re-entered. We will fund recovery drills before adding another booking channel.
 
 ## Data
 
@@ -38,4 +40,4 @@ Pick the questions that could change your choice. Put answers in the numbered se
 - **5–6.** Compare a simpler rule or a better form with an assisted workflow on the same cases. Include review, rework and running costs. Which decisions will remain human?
 - **7–9.** Who chooses representative test cases, including rare costly errors? Measure cost per accepted result and time after review. What error would make you switch back?
 
-*Example.* A draft reply saves two minutes but takes three to verify. Try a shorter form first. Keep refunds under human control.
+*Example.* A draft reply saves two minutes but takes three to verify. Try a shorter form first. Keep payment decisions with Finance.

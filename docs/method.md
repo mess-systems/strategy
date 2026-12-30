@@ -2,7 +2,7 @@
 
 [Русский](method.ru.md) · [Document](../templates/strategy-template.en.md) · [Slides](../templates/strategy-template.en.pptx)
 
-Pick one decision you can make and one you have to ask for. For example, a development team can change how it orders events. The CIO decides whether the resulting service goes live. The boundary between those two decisions helps you name the area you are writing about.
+Start with the work you own. Who would lose what without it? What should the whole area become by the end of the period, and what can you decide? A small team can answer each question in a sentence.
 
 ## Why the same questions recur
 
@@ -10,21 +10,31 @@ Stafford Beer’s [Viable System Model (VSM)](https://en.wikipedia.org/wiki/Viab
 
 At each level someone does the work, coordinates it, allocates resources and checks what happened. Someone looks ahead and someone sets the rules for difficult choices. In a small team one person can wear several hats. These questions still matter when there is no formal department for any of them.
 
-## Build a useful draft
+## Build the strategy
 
-1. **Describe a day that should change (sections 1–2).** Who needs a different outcome? Walk through one real case with the people doing the work. Compare it with what the report claims. Find the wait, the handoff and the person who can free up time.
-2. **Check the promises (section 3).** Write down both sides of each exchange. Ask what the larger area gives you and expects back, what peers need from you and which decisions belong to the people inside your area. For a standalone company, name its owners or board if relevant. If there is no higher level, say so.
-3. **Find the obstacle (sections 4–5).** Cite the notice, observation or conversation that changed your view, with its date. Separate it from your interpretation. Explain what you will protect when aims compete. “Improve service” gives no guidance. “Withhold the arrival estimate until dispatch verifies the time” guides the next reply.
-4. **Choose between real alternatives (section 6).** Compare the same period and resources. State the cost, downside and work you would have to decline under each option. Name who chose, or say the choice is open.
-5. **Make the decision testable (sections 7–9).** Agree on a small first action and a date. Give the starting value, unit, sample and source of a measure. Label a proposed target until the owner agrees. Decide when to continue, change course or stop and what would trigger each response.
+1. **Cover all work (sections 1–2).** Name the people served and the decisions you own. Inventory operations, changes and work ready to retire. Who assigns people and money? How do schedules fit together? Who independently checks reports against underlying records? Use a recent case to test an area-wide observation.
+2. **Compare promises (section 3).** What flows in both directions between your area, the level above, peers and teams inside? At a standalone company consider owners or a board. If there are no subteams, name individual roles and what they decide.
+3. **Find one challenge (sections 4–5).** Who looks ahead at demand or technology? Record sources and dates, separating observation from forecast. Which common obstacle explains the gap? Choose a rule for trade-offs, such as reserving a delivery window only after checking capacity and recovery.
+4. **Compare directions (section 6).** Hold the period and available resources constant. Compare the gains, risks and opportunities lost. What will you stop doing? Whose time or money does that release? Name the decision owner and mark an open choice.
+5. **Choose 3–5 priorities (section 7).** Give each a year-end outcome, owner, staff time, budget, baseline, target, evidence source and dependency. What still matters if the first project goes away? Buying, installing and launching one system are steps. Delivery reliability, contract contribution and recovery can each succeed or fail independently.
+6. **Allocate resources (section 8).** Reconcile operations, change and retirement with the whole budget and workforce. Count shared staff by time. Team amounts are already in the function’s totals. Only then plan the first quarter for each owner.
+7. **Keep decisions visible (section 9).** Who will settle outstanding questions by when? Pick a review date for all priorities, an independent check and a trigger for stopping or moving resources.
 
 ### When another strategy is missing
 
-Start now. In section 3 write, for example, “We assume Finance can confirm refunds on Friday. Can it confirm by closing time? We can test weekdays other than Friday meanwhile.” In section 9 name the person asking and the date to check back.
+In section 3 state the assumption, the question and a safe commitment. For instance, “We expect flat staffing. Will we have time for training? We can check current skills now.” Name the person asking and the date in section 9. When the answer arrives, compare scope, dates and resources. Resolve disagreements with both owners and revise the choices, priorities and slides on both sides.
 
-When the answer arrives, compare the original assumption with the other side’s actual promise, scope, date and resources. Record the difference in section 3. If they conflict, take the trade-off to the decision owners. Record the choice in section 6 and revise actions, targets and slides on both sides. Keep unresolved differences visible.
+### Compare three levels
 
-For example, the [company](../examples/northstar-logistics/company.en.md) wanted six depots and [IT](../examples/northstar-logistics/it.en.md) had twelve engineer-weeks. The agreed trial covered two depots. [Development](../examples/northstar-logistics/development.en.md) took eight weeks and platform engineers four. The June review will consider customer wait time alongside errors. Passing a software test alone cannot settle that decision.
+Open the [company](../examples/northstar-logistics/company.en.md), [IT](../examples/northstar-logistics/it.en.md) and [development](../examples/northstar-logistics/development.en.md) documents. The example uses letters for easy lookup. Plain names work just as well.
+
+| Company | IT | Development |
+| --- | --- | --- |
+| C1 · Reliable windows | I1 · Timely scans | D1 · Correct event order |
+| C2 · Profitable renewals | I2 · Costs and I4 · Invoices | D2 · Tested tariffs and D4 · Trained reviewers |
+| C3 · Dispatch continuity | I3 · Two-hour recovery | D3 · Rollback and access checks |
+
+Now read upwards. Two engineers can certify two depots per quarter. The company moved four March launches to June and September. IT has 20 positions and €3.2m of the company’s 100 positions and €20m for change. Development has ten positions and €1.6m within IT’s share. Count each once.
 
 ### Get help where it matters
 
@@ -32,20 +42,16 @@ Use [domain questions](add-ons.md) if they help. **After choosing a direction**,
 
 If working with an [agent](../skills/assemble-strategy/SKILL.md), ask it to challenge the facts, outside changes, main challenge and choice in four short conversations. You can skip any of them. Have it note the date and what remains open. Recommendations are yours to accept or dismiss. A skipped conversation grants no approval.
 
-## Turn the answers into nine slides
+## Turn nine sections into 11 slides
 
-Slide numbers match section numbers. Copy the title, owner and period to slide 1. Write each slide title as the point you want someone to remember.
-
-| Section and slide | What to show |
+| Slides | Sections and content |
 | --- | --- |
-| 1 | A specific person’s day in the future |
-| 2 | A case and a check on the current result |
-| 3 | The area, what sits above, beside and inside it, and the promises in both directions |
-| 4 | An outside change, evidence and response |
-| 5 | The main obstacle and the rule for trade-offs |
-| 6 | Competing options, the decision and an explicit refusal |
-| 7 | First action, owners, dates and conditions for proceeding |
-| 8 | Baseline and target, how to check them and what must stay safe |
-| 9 | A question, what can proceed and who will decide when |
+| 1–3 | 1–3. Purpose, current work and a diagram of agreements |
+| 4–6 | 4–6. Outside changes, challenge and approach, choice and refusals |
+| 7 | 7. All priorities, owners and measures at a glance |
+| 8 | 8. Division of people and money |
+| 9 | 3 and 7. Two paths across levels, a constraint and the decision |
+| 10 | 8. First-quarter actions |
+| 11 | 9. Open decision, review and stop rule |
 
-Use the [IT deck](../examples/northstar-logistics/it.en.pdf) as a guide to length. Keep detailed evidence in the document. Replace the prompts in the slides and notes. Export a PDF and read each page at presentation size. Check dates, promises and numbers against the document. Keep private drafts and exports outside the public kit.
+Use the [IT example](../examples/northstar-logistics/it.en.pdf) as a guide. Keep section references and use the presentation language in the diagram. Replace prompts and notes. Keep detailed evidence in the document. Check readability at a distance and compare each PDF page with the source. Keep drafts and exports in a private folder outside the kit.

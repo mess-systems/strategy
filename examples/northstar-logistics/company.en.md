@@ -1,45 +1,55 @@
-> **Northstar Logistics is fictional. All figures, decisions and events are illustrative.**
+> **Northstar Logistics is fictional. All figures, events and decisions are illustrative.**
 
 # Northstar Logistics company strategy for 2027
 
-CEO. Plan agreed 8 January 2027. Next review on 31 March.
+CEO · Agreed 8 January 2027 · Next review 31 March
 
-## 1. Purpose and desired future
+## 1. Why we exist and what we will become
 
-We move freight through six depots. When a delivery slips, the customer needs time to rearrange unloading. By June we want customers at the two pilot depots to receive a reliable update before they have to call.
+We carry scheduled loads for regional grocers and manufacturers. Our customers pay to keep their receiving bays and production lines working. By December we want to win repeat contracts on routes between our six depots by keeping delivery windows and recovering quickly from disruptions. We will compete on reliability where we already have enough loads in both directions.
 
-## 2. How the work runs today
+## 2. All the work we do today
 
-In the last 100 delays at the two depots, the median time from the first late scan to a verified customer update was 42 minutes. Dispatch called each depot to reconcile conflicting times. The CEO sets the investment limit. A weekly sample of call records and outgoing messages revealed delays that the delivery completion report hid.
+Our 600 full-time positions cost €90m including fleet, facilities, payroll and suppliers. In 2026, 490 positions and €70m ran transport, depots, sales and support. Another 90 and €18m went into growth and systems. Twenty and €2m maintained local tariffs and duplicate tracking services due to close.
 
-## 3. Agreements with others
+The CEO assigns funds. Dispatch and Sales settle booking conflicts at a daily capacity meeting. Finance matched delivery receipts to bookings and found 86% arrived in the promised window. One late truck was marked complete on departure. The monthly completion report missed the wait at the customer.
 
-- **Above.** The board authorised 12 engineer-weeks in the first quarter. We owe it a recommendation on expansion in June.
-- **Beside.** Two carriers will share their scan schedules. We will report missing events weekly.
-- **Inside.** [IT](it.en.md) gets those 12 weeks and owes us a two-depot trial by 31 March. Dispatch owns customer messages. Depot managers choose shift cover.
+## 3. What we promise each other
 
-## 4. Changes around us
+- **Board, agreed.** Keep total spending and staffing flat. Report delivery performance, contribution and recovery quarterly.
+- **Carriers, agreed.** We guarantee regular volumes in exchange for scan times and backup drivers. Customers confirm unloading slots.
+- **Inside, agreed.** [IT](it.en.md) has 60 of our positions and €9m. Its shared events support C1, cost checks and invoice review support C2, and recovery tests support C3. Depot managers own shifts. Sales may decline bids below the agreed margin.
 
-Two receivers now ask for earlier warning before they reassign unloading bays. Account managers check the new booking terms monthly. A fast, inaccurate estimate can cost a slot.
+## 4. What is changing and what could come next
 
-## 5. Main challenge and approach
+Two grocery buyers now score bids on missed windows. Carrier quotes expire before some annual bids close. The commercial director reviews tender terms and fuel quotes monthly. If buyers shorten windows again, we will price reserved capacity before accepting them.
 
-We lose the most time confirming which scan to trust. Protect the accuracy of the first update, even when a customer wants an immediate arrival estimate.
+## 5. One main challenge and our approach
 
-## 6. Options, choice and refusals
+We sell delivery windows before we know the available capacity, true cost or ability to recover. Only promise a slot we can staff, price and protect. Decline volume if reliability or contribution would suffer.
 
-We could add a dispatcher at each depot and keep calling for confirmation. That adds six shifts of cover daily and leaves the discrepancy in place. We chose to fix the information at two depots first.
+## 6. What we choose and what we refuse
 
-The CEO initially wanted all six live by 31 March. IT showed that development and access checks would consume the whole allocation at two. We agreed on two by 31 March and a June review. We deferred the other four and will keep human approval of messages.
+The board could spend the €20m change budget opening a seventh depot and chasing spot orders. That would add reach but dilute backup coverage. We chose to invest in the six existing depots. No new site, below-cost spot freight or bespoke tracking portals this year. We accept slower volume growth.
 
-## 7. Actions and responsibilities
+The CEO wanted live tracking at all six depots by March. IT reported that only two engineers can certify recovery, limiting launches to two depots per quarter. We agreed on two in March, two in June and two in September, subject to tests. Sales removed the March network promise from bids.
 
-Operations will select shifts by 15 January. IT will deliver the trial by 31 March. In April, dispatch supervisors will start a weekly comparison of late scans with verified updates.
+## 7. Our priorities for the period
 
-## 8. Evidence of progress
+The board agreed three December outcomes. Resources are shares of the change budget.
 
-The CEO agreed to reduce the median from 42 to 20 minutes or less by 30 June across the next 100 delays at the two depots. Operations will compare timestamps with messages. Any incorrect arrival promise triggers a case review before expansion.
+| Priority and year-end result | Owner and resources | Measure and dependency |
+| --- | --- | --- |
+| C1 · Reliable delivery windows for contracted loads | Operations director · 40 people · €8m | On-time receipts from 86% to 95%. Carriers send scans and IT supplies a single timeline. |
+| C2 · Profitable renewals on core routes | Commercial director · 35 people · €7m | Contribution after direct costs from 9% to 14% of contract revenue. Finance agrees costs and IT checks bids and invoices. |
+| C3 · Keep freight moving through outages | Network director · 25 people · €5m | Depots resuming dispatch within two hours in drills from 1/6 to 6/6. IT restores systems and carriers supply cover. |
+
+## 8. Where people and money go, then the first quarter
+
+Of 600 positions and €90m, daily operations retain 480 and €68m. The priorities take 100 and €20m. Winding down the old tariffs and portals takes 20 and €2m. Central scheduling frees ten positions and €2m for change. The IT amounts are included. Train dispatchers to recover loads manually before switching systems.
+
+**First quarter.** In January Operations will agree receipt times with customers. By February Commercial will review a sample of renewals with Finance. In March the network director will rehearse an outage at the first two depots. Only those passing recovery and data checks may launch.
 
 ## 9. Open decisions and review
 
-We assume both carriers can supply night scans. Procurement will ask them by 15 February. Day shifts can start independently. On 31 March we will review readiness. On 30 June the board will weigh the time saved against errors and decide whether to extend the trial.
+Procurement will ask carriers by 15 February whether night scans are guaranteed. Day trials can proceed. Each quarter Finance samples receipts and invoices, and the board witnesses recovery results. If delivery performance falls below 86%, move expansion staff back to dispatch. A failed drill postpones the next pair. In December the board will decide on new routes using all three measures.

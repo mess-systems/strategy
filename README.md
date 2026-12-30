@@ -2,7 +2,7 @@
 
 [Русский](README.ru.md)
 
-**Who depends on your work, and what should they be able to do by the end of the period?** Write one sentence about an ordinary day. That is the start of your strategy.
+**Why does your area need to exist, and what should it become by the end of the year?** Start with the people who depend on you and the decisions you own. Use the same nine sections for a company, function, department, product or team.
 
 | Language | Answer the questions | Edit the slides | Preview |
 | --- | --- | --- | --- |
@@ -11,22 +11,20 @@
 
 ## Start with the work you own
 
-1. **Choose a level.** Name the area you can make decisions about. It could be a company, a function, a department, a product or a team. Write down where your authority ends.
-2. **Copy the Markdown file into a private folder.** A text editor is enough. Replace the quoted questions and examples with answers. Start with the sentence above and one recent case. No strategy above you yet? In section 3, write what you assume, what you need to ask and what you can promise now. Keep going.
-3. **Make the choice visible.** Compare options and say what you will drop. Put unanswered questions in section 9 with a person to ask and a date. Delete the prompts when you have a draft to share.
-4. **Copy the deck.** Each of the nine slides draws on the section with the same number. Replace the questions, diagram labels and footer. Keep proposals visibly open. For the original layout use [IBM Plex Sans and IBM Plex Mono](https://github.com/IBM/plex).
+1. **Copy the document into a private folder.** A text editor is enough. Describe your destination in section 1. In section 2 list everything you run, change and intend to stop. Use a recent case to check your conclusions.
+2. **Compare promises.** What do you owe others and what do they owe you? If there is no strategy above you, record your assumption, question and safe commitment in section 3. Continue.
+3. **Make the choice.** Consider outside changes, identify one main challenge and compare alternatives. Choose 3–5 outcomes for the whole period. Say what you refuse. Allocate people and money before planning the first quarter. Keep open decisions in section 9.
+4. **Present the answers.** Remove prompts and fill the 11 slides using the section references on each. Install [IBM Plex Sans and IBM Plex Mono](https://github.com/IBM/plex) for the original layout.
 
-Work alone or ask an agent to [interview you](skills/assemble-strategy/SKILL.md). You own the decisions. The [method](docs/method.md) and [extra questions for IT, Data, Cybersecurity and AI](docs/add-ons.md) are optional.
+A small team can give short answers and pick three priorities. Work alone or ask an agent to [interview you](skills/assemble-strategy/SKILL.md). You decide which suggestions to accept. The [method](docs/method.md) and [questions for IT, Data, Cybersecurity and AI](docs/add-ons.md) are optional.
 
-## One case at three levels
+## Three 2027 strategies at the fictional Northstar Logistics
 
-At the fictional Northstar Logistics the CEO wanted all six depots ready by March. IT could test only two in the time available. Compare sections 3 and 6 to see how the promise changed.
-
-| Area | What the owner is trying to change |
+| Area | Choice |
 | --- | --- |
-| [Company](examples/northstar-logistics/company.en.md) | The CEO wants to cut the median wait for a verified update to 20 minutes or less. |
-| [IT](examples/northstar-logistics/it.en.md) | The CIO wants conflicting times in at most 4 out of 100 delays. See the [finished slides](examples/northstar-logistics/it.en.pdf) or [edit a copy](examples/northstar-logistics/it.en.pptx). |
-| [Software development](examples/northstar-logistics/development.en.md) | The team needs to display the right event in all 20 test cases. |
+| [Company](examples/northstar-logistics/company.en.md) | Invest in reliable deliveries, profitable contracts and recovery at six depots. Postpone the seventh. |
+| [IT](examples/northstar-logistics/it.en.md) | Divide 60 positions and €9m between running services, four priorities and retiring old systems. [View the deck](examples/northstar-logistics/it.en.pdf) or [edit a copy](examples/northstar-logistics/it.en.pptx). |
+| [Software development](examples/northstar-logistics/development.en.md) | Give stable teams responsibility for eight services. With two qualified recovery engineers, the company agrees to launch at two depots per quarter. |
 
 ## Why one template works
 

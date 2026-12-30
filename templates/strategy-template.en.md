@@ -2,62 +2,74 @@
 
 [Owner] · [Draft or decision date] · [Next review]
 
-> Copy this file. Replace each quoted prompt and example with your answer. If you get stuck, record the question in section 9 and keep going. Delete these instructions before sharing.
+> Replace the quoted prompts with your answers. The examples describe a fictional repair business. A small team can use one sentence per answer and three short priority entries. Put unknowns in section 9 and keep going.
 
-## 1. Purpose and desired future
+## 1. Why we exist and what we will become
 
-> Who relies on us, what do we decide and what will those people be able to do by the end of the period? Describe one ordinary day.
+> Who would lose what if our area disappeared? Who will we serve, where will we focus, and what should be different across our area by the end of the period? What can we decide ourselves?
 >
-> *Example.* We run returns. By June, a shopper can see the refund date before leaving the counter. Finance still sets refund limits.
+> *Company.* We keep regional clinics working. By December we will guarantee repairs across three regions instead of selling visits one at a time.
+> *Function.* Service operations will take responsibility for restoring equipment across all branches, including parts and scheduling.
+> *Team.* We will own parts availability for every branch. We choose stock levels within the purchasing limit.
 
-## 2. How the work runs today
+## 2. All the work we do today
 
-> Follow one recent case. Where does work wait? How do people coordinate? Who assigns time or money, and what can you check directly against the report?
+> List the services we run, changes under way and work ready to stop. How much money and staff time does each take? Who allocates them? Where do schedules clash and who settles it? Who checks results independently of the people reporting them? Use a recent case to test the overall picture.
 >
-> *Example.* A clerk logs the return and Finance checks it overnight. The store manager assigns one clerk per shift. Our report calls the sale closed, but 7 of 20 receipts still lack a date.
+> *Example.* Of 20 people, 15 handle repairs, four open branches and one compiles reports. The service director assigns shifts. A shared rota resolves clashes. Finance checked 60 closed jobs. Eleven needed a second visit, including one closed while the part was still in transit.
 
-## 3. Agreements with others
+## 3. What we promise each other
 
-> What do we take from above and promise back? What do peers exchange with us? What do we ask of the people or teams inside our area, and what can they decide? Name the other party and mark each agreement as confirmed or proposed. In a small team, use individual roles.
+> What does the level above give us and expect back? What do we exchange with peers? What do we ask of teams or people inside our area, and what do they decide? Mark promises as agreed or proposed. Follow at least two priorities both ways when possible. Which limit must others plan around?
 >
-> *Example.* Retail gives us one shift for training. We owe it a weekly count of missing dates. Finance supplies cutoffs and gets disputed cases. Shift leads choose who checks receipts. Only the Finance exchange is still a proposal.
-
-> **No plan above or beside you?** Record your assumption, the exact question and what you can safely promise now. Leave space for the eventual answer and its effect on your choice in section 6.
+> *Example.* The company funds three regions. Operations promises repair times, gets demand forecasts from Sales and gives it bookable slots. Branches choose shifts. A shortage of trained staff rules out a fourth region.
 >
-> *Example.* We assume Finance can confirm Friday dates. Can it do so before closing? Until it answers, we will test Monday through Thursday.
-
-## 4. Changes around us
-
-> What changed outside our control? Who noticed, what evidence do they have and how does it affect our plans?
+> **No strategy above or beside you yet?** Write the assumption, the question to ask and what you can safely promise. Compare the answer with sections 6–8 when it arrives.
 >
-> *Example.* A bank notice moved Friday’s cutoff forward. The duty manager checks notices weekly. We now need a separate Friday estimate.
+> *Example.* We assume current funding continues. Will Finance protect training time? We can still check stock now.
 
-## 5. Main challenge and approach
+## 4. What is changing and what could come next
 
-> What single obstacle explains the gap? Which rule will guide a hard choice when two goals compete?
+> Which outside changes could alter demand, costs or the skills we need? What evidence do we have? Who looks ahead, how often and which sign would make us reconsider?
 >
-> *Example.* Clerks lack the cutoff at the counter. Give a later date we can keep whenever speed conflicts with accuracy.
+> *Example.* Two suppliers announced longer lead times. Purchasing checks delivery dates monthly. A six-week wait would make local stocks cheaper than rush orders.
 
-## 6. Options, choice and refusals
+## 5. One main challenge and our approach
 
-> Compare two feasible paths, their cost and risk. Which do we choose, who decided and what work loses its place?
+> What single obstacle explains why the whole area cannot yet deliver the future in section 1? What rule will guide us when two worthwhile goals compete?
 >
-> *Example.* A printed sheet takes one shift but goes stale. The store manager chose a live lookup costing two weeks. We will defer the loyalty screen to make room.
+> *Example.* We sell response times without knowing which parts or skills are available. Only promise a repair date when both are secured, even if we lose an order.
 
-## 7. Actions and responsibilities
+## 6. What we choose and what we refuse
 
-> Who does what first, by when and with what resources? What has to work before the next step?
+> Compare two feasible directions using the same budget and period. What do we gain, risk and give up? Who chose? Name work we will stop, decline or postpone and what that frees up.
 >
-> *Example.* By 5 May the shift lead will test ten receipts with Finance. If the dates agree, two clerks will try the lookup for one week.
+> *Company.* We chose repeat contracts over a fourth region. We give up new territory to fund reliable repairs.
+> *Function.* We will train existing technicians instead of hiring a separate emergency crew. We lose short-term cover.
+> *Team.* We will stock common parts locally and decline same-day promises for rare parts. This keeps cash available for fast-moving stock.
 
-## 8. Evidence of progress
+## 7. Our priorities for the period
 
-> Which outcome matters to the people we serve? Give a baseline, proposed or agreed target, deadline, evidence source and a result we must protect.
+> Choose 3–5 results that together address the challenge. Which needs across the area would remain if the first project were cancelled? Avoid listing stages of one project. For each give an owner, a result by period end, people and money, a measure with baseline and target, and what must come from whom. Mark unconfirmed targets. Use one entry per priority.
 >
-> *Example.* The manager wants to cut missing dates from 7 to 1 per 20 receipts by June. Each Friday a clerk will compare receipts with bank records and count early promises separately.
+> *Example.* **Fewer repeat visits.** By December, branches can complete routine repairs on site. The service lead has four people and €300k. First-visit fixes rise from 72% to 90% in the job log. Purchasing must reserve common parts.
+>
+> **Shift coverage.** By December each branch can staff night calls. Training lead, one person, €120k. Qualified branches rise from one to three on the rota. Managers must release trainees.
+>
+> **Affordable guarantees.** By December every contract covers parts and labour. Pricing lead, one person, €80k. Costed renewals rise from 60% to 100% in the contract register. Finance supplies rates.
+
+## 8. Where people and money go, then the first quarter
+
+> Divide the whole budget and available time between ongoing work, change and winding work down. What moves from last year? Do the totals add up? Show which priorities share resources and count them once. What skills are missing?
+>
+> *Example.* Of 20 people and €1.6m, 13 and €1m run services, six and €500k fund the priorities, one and €100k retire old reports. The four people improving repairs are part of the six.
+>
+> **Only then plan the first quarter.** What does each owner do first, by when, and what must be true before the next step?
+>
+> *Example.* By March the service lead will test the parts list in two branches. Expand only if repeat visits fall without longer waits.
 
 ## 9. Open decisions and review
 
-> What is unknown, who will ask whom by when, and what can proceed meanwhile? When will we compare the results and decide to continue, change or stop?
+> Which targets or commitments still need a decision? Who asks whom by when, and what can proceed meanwhile? When will we review all priorities, who checks the evidence, what must not get worse and when will we move resources or stop?
 >
-> *Example.* We assume the bank covers weekends. The manager will ask Finance by 3 May. Weekday tests can proceed. On 1 June, pause expansion if any promised date was too early.
+> *Example.* The director asks Finance about training by 15 January. Stock checks continue. Each quarter Finance samples completed jobs. If waits rise for two months, pause expansion and return staff to repairs.
