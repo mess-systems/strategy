@@ -1,86 +1,63 @@
----
-title: "Unified IT, Data, Cybersecurity and AI strategy for [PERIOD]"
-status: draft
-period: "[PERIOD]"
-domains: [it, data, cybersecurity, ai]
-owner: "[Strategy owner role]"
-public-ok: false
-created: "[YYYY-MM-DD]"
----
+# [Area] strategy for [period]
 
-# IT, Data, Cybersecurity and AI strategy for [PERIOD]
+[Owner] · [Draft or decision date] · [Next review]
 
-> Work in a private copy. Replace the prompts and reconcile IDs with `traceability.yaml` and `gaps.yaml`.
+> Copy this file. Replace each quoted prompt and example with your answer. If you get stuck, record the question in section 9 and keep going. Delete these instructions before sharing.
 
-## 1. Context and baseline
+## 1. Purpose and desired future
 
-[Business goal, scope, horizon and hard constraints from the company brief.]
+> Who relies on us, what do we decide and what will those people be able to do by the end of the period? Describe one ordinary day.
+>
+> *Example.* We run returns. By June, a shopper can see the refund date before leaving the counter. Finance still sets refund limits.
 
-| Domain | Baseline on [DATE] | Evidence |
-|---|---|---|
-| IT | [Services, team and bottlenecks] | [Document] |
-| Data | [Quality, access and lineage] | [Document] |
-| Cybersecurity | [Access controls, secrets and monitoring] | [Document] |
-| AI | [Pilots and data sharing limits] | [Document] |
+## 2. How the work runs today
 
-Bring over the 3–6 factors selected in `environment.md`. Use one line per factor.
+> Follow one recent case. Where does work wait? How do people coordinate? Who assigns time or money, and what can you check directly against the report?
+>
+> *Example.* A clerk logs the return and Finance checks it overnight. The store manager assigns one clerk per shift. Our report calls the sale closed, but 7 of 20 receipts still lack a date.
 
-- [Fact] [Change and its effect on the decision] ([primary source](https://example.org/), [date checked]).
+## 3. Agreements with others
 
-## 2. Diagnosis
+> What do we take from above and promise back? What do peers exchange with us? What do we ask of the people or teams inside our area, and what can they decide? Name the other party and mark each agreement as confirmed or proposed. In a small team, use individual roles.
+>
+> *Example.* Retail gives us one shift for training. We owe it a weekly count of missing dates. Finance supplies cutoffs and gets disputed cases. Shift leads choose who checks receipts. Only the Finance exchange is still a proposal.
 
-| Check | Question | Evidence or [Assumption] | Bottleneck |
-|---|---|---|---|
-| Operations | Who delivers value and what slows them down? | [Evidence] | [Constraint] |
-| Cross-domain coordination | Where do standards, permissions or dependencies clash? | [Evidence] | [Constraint] |
-| Management and independent audit | How are resources allocated? What do CI checks, SIEM logs or restore drills show? | [Evidence] | [Constraint] |
-| External sensing and adaptation | Who tracks threats, regulations and technology shifts and acts on them? | [Evidence] | [Constraint] |
-| Policy and balance | Who weighs operations against change and sets risk appetite? | [Evidence] | [Constraint] |
+> **No plan above or beside you?** Record your assumption, the exact question and what you can safely promise now. Leave space for the eventual answer and its effect on your choice in section 6.
+>
+> *Example.* We assume Finance can confirm Friday dates. Can it do so before closing? Until it answers, we will test Monday through Thursday.
 
-**Core challenge.** [Describe the obstacle and its cause in 2–3 sentences.]
+## 4. Changes around us
 
-**Guiding policy.** [Explain how to choose actions in 1–2 sentences.]
+> What changed outside our control? Who noticed, what evidence do they have and how does it affect our plans?
+>
+> *Example.* A bank notice moved Friday’s cutoff forward. The duty manager checks notices weekly. We now need a separate Friday estimate.
 
-## 3. Unified priorities and cross-domain decisions
+## 5. Main challenge and approach
 
-[Selected option from `options.md` and order of work. Give each priority an ID and outcome.]
+> What single obstacle explains the gap? Which rule will guide a hard choice when two goals compete?
+>
+> *Example.* Clerks lack the cutoff at the counter. Give a later date we can keep whenever speed conflicts with accuracy.
 
-| Priorities and domains | Dependency or conflict | Resolution |
-|---|---|---|
-| [P1 → P2, domains] | [Competing goals] | [What comes first, who compromises and how to check readiness] |
+## 6. Options, choice and refusals
 
-## 4. Initiatives and traceability
+> Compare two feasible paths, their cost and risk. Which do we choose, who decided and what work loses its place?
+>
+> *Example.* A printed sheet takes one shift but goes stale. The store manager chose a live lookup costing two weeks. We will defer the loyalty screen to make room.
 
-Repeat for each priority. Replace missing links with a `GAP-NNN` from section 6.
+## 7. Actions and responsibilities
 
-### [P1. Title]
+> Who does what first, by when and with what resources? What has to work before the next step?
+>
+> *Example.* By 5 May the shift lead will test ten receipts with Finance. If the dates agree, two clerks will try the lookup for one week.
 
-- **Domains and owner.** [Domains, accountable role, teams and systems.]
-- **Evidence.** [Link to a fact or diagnosis finding.]
-- **Catalogs.** [Capability module, requirement IDs, blueprint folder, tech-radar card and ring.]
-- **Cost and value.** [Link to the calculation or gap.]
-- **First step.** [Concrete action for the next 2–4 weeks.]
+## 8. Evidence of progress
 
-## 5. Outcome metrics
+> Which outcome matters to the people we serve? Give a baseline, proposed or agreed target, deadline, evidence source and a result we must protect.
+>
+> *Example.* The manager wants to cut missing dates from 7 to 1 per 20 receipts by June. Each Friday a clerk will compare receipts with bank records and count early promises separately.
 
-| ID | Outcome metric | Baseline and source | Target | Approved by |
-|---|---|---|---|---|
-| P1 | [What changes] | [Starting value] | TBD | [Role after decision] |
+## 9. Open decisions and review
 
-## 6. Assumptions and gap register
-
-- [Assumption] [What needs checking, how, by whom and when.]
-
-| ID | Priority and domain | Missing artifact | Target repository | Severity |
-|---|---|---|---|---|
-| GAP-001 | [P1, domain] | [Type and description] | [Repository] | [High, medium or low] |
-
-## 7. Explicit non-goals
-
-- [Deferred work, reason and conditions for reconsidering.]
-
-## 8. Review cadence and sources
-
-- **Quarterly review.** [Who checks metrics, assumptions and gaps, on what dates and when to change or stop an initiative.]
-- **Sign-off.** [Owner decision on targets and review schedule, date and annual planning window.]
-- **Sources.** [Titles, links to documents and primary sources, dates checked.]
+> What is unknown, who will ask whom by when, and what can proceed meanwhile? When will we compare the results and decide to continue, change or stop?
+>
+> *Example.* We assume the bank covers weekends. The manager will ask Finance by 3 May. Weekday tests can proceed. On 1 June, pause expansion if any promised date was too early.
