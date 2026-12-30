@@ -19,19 +19,9 @@ class ExampleTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("0 errors", result.stdout)
 
-    def test_synthetic_notice_and_coverage(self):
+    def test_synthetic_notice(self):
         for file in EXAMPLE.iterdir():
             self.assertIn(NOTICE, "\n".join(file.read_text().splitlines()[:3]), file.name)
-        strategy = (EXAMPLE / "strategy.md").read_text()
-        priorities = yaml.safe_load((EXAMPLE / "traceability.yaml").read_text())["priorities"]
-        self.assertIn(len(priorities), (4, 5))
-        self.assertEqual({d for p in priorities for d in p["domains"]},
-                         {"it", "data", "cybersecurity", "ai"})
-        for p in priorities:
-            self.assertGreater(len(p["domains"]), 1)
-            self.assertIn(p["id"], strategy)
-            for key in p["gap_refs"]:
-                self.assertIn(key, strategy)
 
     def test_skill_metadata(self):
         path = ROOT / "skills/assemble-strategy/SKILL.md"

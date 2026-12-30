@@ -1,6 +1,5 @@
-"""Mutate a copy of the worked example. Never write sensitive fixtures to the repository."""
+"""Use an independent draft so warnings in the worked example cannot break these tests."""
 
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -17,9 +16,31 @@ class ValidatorTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.folder = Path(temp.name)
-        shutil.copytree(ROOT / "examples/northstar-logistics", self.folder, dirs_exist_ok=True)
-        self.trace = self.read("traceability.yaml")
-        self.priority = self.trace["priorities"][0]
+        self.write("company-brief.yaml", {
+            "company": {"name": "Test", "period": "2027", "profile": "Demo", "goals": ["Test"]},
+            "baseline": dict.fromkeys(["it", "data", "cybersecurity", "ai"], "Pilot"),
+            "constraints": ["Time"], "assumptions": [], "public-ok": True,
+        })
+        self.priority = {
+            "id": "P1", "title": "Pilot", "domains": ["it"], "owner": "Lead",
+            "source_refs": ["diagnosis.md"], "metric": "Time", "first_step": "Measure",
+            "target_value": "TBD", "target_approved_by": None, "value_model_ref": None,
+            "links": {"capabilities": ["M-IAM"], "requirements": ["T-IAM-008"],
+                      "blueprints": ["data-sql-access"], "tech_radar": ["openbao"]},
+            "gap_refs": ["GAP-001"],
+        }
+        self.trace = {"priorities": [self.priority]}
+        self.write("gaps.yaml", {"gaps": [{
+            "id": "GAP-001", "priority_id": "P1", "domain": "it", "severity": "low",
+            "missing_artifact_type": "value_model", "target_repo": "finance", "description": "Cost",
+        }]})
+        for name in ("options.md", "diagnosis.md", "environment.md"):
+            (self.folder / name).write_text("[Source](https://example.org/)")
+        self.strategy = self.folder / "strategy.md"
+        self.strategy.write_text(
+            "---\npublic-ok: true\n---\n[Source](https://example.org/)\n## 5. Outcome metrics\n"
+            "| ID | Target |\n|---|---|\n| P1 | TBD |\n## 6. Gaps\nGAP-001\n"
+        )
 
     def read(self, name):
         return yaml.safe_load((self.folder / name).read_text())
@@ -29,7 +50,8 @@ class ValidatorTests(unittest.TestCase):
 
     def check(self, expected=None, **kwargs):
         self.write("traceability.yaml", self.trace)
-        errors = validate(self.folder, **kwargs)
+        groups = validate(self.folder, **kwargs)
+        errors = [msg for messages in groups.values() for msg in messages]
         if expected is None:
             self.assertEqual(errors, [])
         else:
@@ -69,6 +91,7 @@ class ValidatorTests(unittest.TestCase):
         for target in ("TBD", "Требует утверждения"):
             self.priority["target_value"] = target
             self.priority["target_approved_by"] = None
+            self.strategy.write_text(self.strategy.read_text().replace("TBD", target))
             self.check()
         self.priority.update(target_value=10, target_approved_by="  ")
         self.check("target_approved_by")
@@ -83,7 +106,10 @@ class ValidatorTests(unittest.TestCase):
 
     def test_gap_must_match_priority_type_and_domain(self):
         gaps = self.read("gaps.yaml")
-        gap = gaps["gaps"][2]
+        gap = gaps["gaps"][0]
+        gap["missing_artifact_type"] = "blueprint"
+        self.priority.update(value_model_ref="options.md")
+        self.priority["links"]["blueprints"] = ["GAP-001"]
         for key, value in (("priority_id", "P2"), ("domain", "ai"),
                            ("missing_artifact_type", "requirement"), ("id", "GAP-999")):
             with self.subTest(key=key):
@@ -93,11 +119,14 @@ class ValidatorTests(unittest.TestCase):
                 self.check("links.blueprints")
                 gap[key] = original
         self.write("gaps.yaml", gaps)
-        self.trace["priorities"][2]["links"]["blueprints"] = []
+        self.priority["links"]["blueprints"] = []
         self.check()
 
     def test_missing_value_model(self):
-        pilot = self.trace["priorities"][-1]
+        pilot = self.priority
+        pilot["gap_refs"] = []
+        self.write("gaps.yaml", {"gaps": []})
+        self.strategy.write_text(self.strategy.read_text().replace("GAP-001", ""))
         del pilot["value_model_ref"]
         self.check("value_model_ref")
         pilot["value_model_ref"] = "invented"
@@ -166,19 +195,80 @@ class ValidatorTests(unittest.TestCase):
             ("api_key" + "=synthetic", "credential"),
             ("-----BEGIN " + "OPENSSH PRIVATE KEY-----", "private key"),
             ("test." + "local", "internal hostname"),
+            ("test." + "lab", "internal hostname"),
+            ("https://" + "demo:" + "synthetic" + "@example.org", "URL credentials"),
+            ("C:" + "\\Users\\demo", "home path"),
+            *[(prefix + "." + "X" * 24, "OpenBao token") for prefix in "sbr"],
             *[("/" + root + "/demo", "home path") for root in ("home", "Users")],
         ]:
             (self.folder / "notes.txt").write_text(sample)
             self.check(label)
 
+    def cli(self, *args):
+        self.write("traceability.yaml", self.trace)
+        return subprocess.run(
+            [sys.executable, ROOT / "scripts/validate.py", self.folder, *args],
+            capture_output=True, text=True,
+        )
+
+    def test_observe_and_strict_collect_the_same_findings(self):
+        del self.priority["owner"]
+        self.priority.update(source_refs=[], target_value=42, metric="", first_step="", gap_refs=[])
+        self.priority["links"]["requirements"] = ["unknown"]
+        self.strategy.write_text(self.strategy.read_text() + "Unverified volume\n")
+        observe = self.cli()
+        strict = self.cli("--strict")
+        self.assertEqual(observe.returncode, 0, observe.stderr)
+        self.assertEqual(strict.returncode, 1)
+        self.assertIn("observe", observe.stdout)
+        self.assertIn("strict", strict.stdout)
+        self.assertEqual(observe.stderr.replace("warning [", "error ["), strict.stderr)
+        for check in ("schema", "targets", "catalog", "gaps", "assumptions", "consistency"):
+            self.assertIn(f"warning [{check}]", observe.stderr)
+        self.assertRegex(observe.stderr, r"traceability.yaml:\d+ .*owner")
+        self.assertIn("strategy.md:11:", observe.stderr)
+
+    def test_templates_and_consistency(self):
+        for language, pending in (("en", "TBD"), ("ru", "Требует утверждения")):
+            with self.subTest(language=language):
+                template = (ROOT / f"templates/strategy-template.{language}.md").read_text()
+                template = template.replace("P1 → P2", "P1")
+                self.priority["target_value"] = pending
+                self.strategy.write_text(template)
+                self.check()
+                self.strategy.write_text(template.replace(f"| {pending} |", "| 42 |"))
+                self.check("target_value")
+        self.strategy.write_text(self.strategy.read_text().replace("P1", "P2") + "GAP-123\n")
+        self.check("P2 missing from traceability.yaml")
+        self.check("priority ID missing from strategy.md")
+        self.check("GAP-123 missing from gaps.yaml")
+
+    def test_file_failures_in_observe(self):
+        self.priority["source_refs"] = ["../outside.md"]
+        self.assertEqual(self.cli().returncode, 1)
+        self.priority["source_refs"] = ["diagnosis.md"]
+        self.strategy.write_text("[outside](../outside.md)")
+        self.assertEqual(self.cli().returncode, 1)
+        self.strategy.unlink()
+        self.assertEqual(self.cli().returncode, 1)
+        self.strategy.symlink_to(ROOT / "README.md")
+        self.assertIn("outside the strategy folder", self.cli().stderr)
+
+    def test_public_leak_fails_both_modes_without_echo(self):
+        sample = "s." + "X" * 24
+        (self.folder / "notes.txt").write_text(sample)
+        for flags in ((), ("--strict",)):
+            result = self.cli("--public", *flags)
+            self.assertEqual(result.returncode, 1)
+            self.assertIn("notes.txt:1: possible OpenBao token", result.stderr)
+            self.assertNotIn(sample, result.stdout + result.stderr)
+
     def test_cli_fails_without_echoing_secret_or_yaml(self):
         sample = "github_pat_" + "X" * 60
         (self.folder / "gaps.yaml").write_text("gaps: [" + sample)
-        result = subprocess.run(
-            [sys.executable, ROOT / "scripts/validate.py", self.folder, "--public"],
-            capture_output=True, text=True,
-        )
+        result = self.cli("--public")
         self.assertEqual(result.returncode, 1)
+        self.assertIn("invalid YAML", result.stderr)
         self.assertIn("gaps.yaml:1: possible token", result.stderr)
         self.assertNotIn(sample, result.stdout + result.stderr)
         self.assertNotIn("Traceback", result.stderr)

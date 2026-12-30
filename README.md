@@ -21,7 +21,7 @@ For real work, copy the materials into a private repository. Give the [assemble-
 
 ## Six steps and four human stops
 
-At each stop wait for an explicit decision and record it.
+These four stops are recommended. The owner can skip a stop. The agent records each decision or skip and its date in the corresponding file. A skip leaves the decision open.
 
 1. Capture goals, baseline and constraints in `company-brief.yaml`. **Stop 1** for confirmation.
 2. Cite each external finding in `environment.md`. **Stop 2** for the owner to select 3–6 material factors.
@@ -30,9 +30,15 @@ At each stop wait for an explicit decision and record it.
 5. Resolve conflicts and dependencies in `strategy.md`. Link artifacts in `traceability.yaml` and record missing links in `gaps.yaml`.
 6. Validate, obtain human sign-off on metric targets and quarterly reviews, then recheck the files.
 
-## What the checks cover
+## Reading the report
 
-The validator checks the seven files against [schemas](schema/) and the [offline catalog](catalogs/mess-systems-index.yaml). It checks owners, sources, outcomes, first steps, target approvals, matching gaps, assumption markers and Markdown HTTPS citations. It checks link syntax and local file presence offline. Reviewers must confirm the source content, applicability and human decisions.
+This is an early version. The method checks are recommendations and may become strict after practical use. The agent shows the findings to the strategy owner, who decides what to address.
+
+- **Observe** is the default. The CLI groups warnings by check with file locations and exits 0 for method findings.
+- **Strict** is opt-in. Run `python3 scripts/validate.py --strict <strategy-folder>` to fail on the same findings.
+- Both modes fail on missing, unreadable or unparseable files, local references outside the output folder and public privacy findings.
+
+The validator checks the seven files against [schemas](schema/) and the [offline catalog](catalogs/mess-systems-index.yaml). It checks owners, sources, outcomes, first steps, target approvals, matching gaps, assumption markers and Markdown HTTPS citations. It compares priority IDs, gap references and section 5 targets in `strategy.md` with the YAML records. It checks link syntax and local file presence offline. Reviewers must confirm the source content, applicability and human decisions.
 
 `public-ok: true` in the brief or strategy frontmatter enables a privacy scan of the entire output folder. Force it with `--public` and add private DNS suffixes with repeated `--internal-suffix` options. Review results manually for private information before sharing. Passing the scan grants no publication rights.
 

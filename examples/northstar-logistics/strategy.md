@@ -42,7 +42,7 @@ Adopt [package A](options.md). Reconcile events (P1), limit depot access (P2), r
 
 ## 4. Initiatives and traceability
 
-The [priority records](traceability.yaml) give all artifact IDs. The [catalog](../../catalogs/mess-systems-index.yaml) pins their source files.
+The [priority records](traceability.yaml) give all artifact IDs. The toolkit catalog pins their source files.
 
 | Priority and owner | First step | Evidence and implementation |
 |---|---|---|
